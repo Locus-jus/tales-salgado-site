@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# noindex em todas as páginas; autenticação requerida para staging remoto.
